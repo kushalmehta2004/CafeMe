@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Me | Best Breakfast Sandwiches & Coffee SF Financial District</title>
+    <meta name="description" content="Cafe Me: SF Financial District's hidden gem for breakfast sandwiches and fresh coffee. Located at 500 Washington St near the Transamerica Pyramid. Open Mon-Thu 5:30 AM – 3 PM, Fri 5:30 AM – 1 PM.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cafe Me | Best Breakfast Sandwiches & Coffee in SF">
+    <meta property="og:description" content="Handcrafted breakfast sandwiches and premium coffee in the heart of San Francisco. Fast, fresh, and local.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:wght@400;600;700&family=Lora:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        espresso: '#2C1A0E',
+                        cream: '#F5ECD7',
+                        amber: '#D4872A',
+                        sage: '#7A9E7E',
+                        'near-black': '#1A1A1A',
+                        'footer-black': '#111111',
+                    },
+                    fontFamily: {
+                        serif: ['Lora', 'Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        script: ['Dancing Script', 'cursive'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #F5ECD7;
+            color: #1A1A1A;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .nav-scrolled {
+            background-color: #2C1A0E;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .menu-item.hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body class="bg-cream text-near-black">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-50 transition-all duration-300 px-6 py-4 flex items-center justify-between bg-transparent">
+        <div class="flex items-center space-x-2">
+            <span class="text-3xl font-script text-amber">Cafe Me</span>
+            <svg class="w-6 h-6 text-amber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center space-x-8 text-cream">
+            <a href="#menu" class="hover:text-amber transition-colors">Menu</a>
+            <a href="#location" class="hover:text-amber transition-colors">Hours & Location</a>
+            <a href="#about" class="hover:text-amber transition-colors">About</a>
+            <a href="#contact" class="hover:text-amber transition-colors">Contact</a>
+            <a href="https://goo.gl/maps/YOUR_GOOGLE_MAPS_LINK" target="_blank" class="bg-amber text-white px-6 py-2 rounded-full font-semibold hover:bg-opacity-90 transition-all shadow-md">📍 Find Us</a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button id="menu-toggle" class="md:hidden text-amber p-2">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="fixed inset-0 bg-espresso z-[60] transform translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-cream text-2xl font-serif">
+        <button id="close-drawer" class="absolute top-6 right-6 text-amber">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+        <a href="#menu" class="hover:text-amber">Menu</a>
+        <a href="#location" class="hover:text-amber">Hours & Location</a>
+        <a href="#about" class="hover:text-amber">About</a>
+        <a href="#contact" class="hover:text-amber">Contact</a>
+        <a href="https://goo.gl/maps/YOUR_GOOGLE_MAPS_LINK" target="_blank" class="bg-amber text-white px-8 py-3 rounded-full font-semibold">📍 Find Us</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center text-center px-6 overflow-hidden">
+        <!-- Hero Background (Gradient/Placeholder as requested) -->
+        <div class="absolute inset-0 bg-espresso">
+            <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1501339819358-ee5969a2f2ed?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-espresso/60 via-espresso/40 to-espresso/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl fade-up">
+            <p class="uppercase tracking-widest text-amber font-semibold text-sm mb-4">Est. in San Francisco's Financial District</p>
+            <h1 class="text-4xl sm:text-6xl text-cream font-bold mb-6 leading-tight">Your Morning, Made Right.</h1>
+            <p class="text-lg md:text-xl text-cream/90 mb-10 max-w-2xl mx-auto">Handcrafted breakfast sandwiches & premium coffee — Mon-Thu until 3 PM, Fri until 1 PM.</p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#menu" class="bg-amber text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition-all transform hover:scale-105 shadow-lg">View Our Menu ↓</a>
+                <a href="#location" class="border-2 border-cream text-cream px-8 py-4 rounded-lg font-bold text-lg hover:bg-cream hover:text-espresso transition-all transform hover:scale-105">Get Directions</a>
+            </div>
+        </div>
+
+        <!-- Decorative Divider -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-[60px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C49.63,16.4,114.35,30.73,182.47,43.07,242.65,54,306.34,57.65,321.39,56.44Z" class="fill-cream"></path>
+            </svg>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- Menu Section (Top Sellers) -->
+    <section id="menu" class="bg-cream py-20 px-6 overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center mb-12 fade-up">
+            <h2 class="text-4xl md:text-5xl text-espresso font-bold mb-4">Top Sellers</h2>
+            <p class="text-near-black/70 text-lg">Our neighborhood favorites, perfected over the years.</p>
+        </div>
+
+        <!-- Menu Grid -->
+        <div id="menu-grid" class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 fade-up">
+            <!-- Item 2 -->
+            <div class="menu-item bg-white p-6 rounded-xl shadow-sm border border-amber/10 hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-espresso text-xl"> Croissant, Egg & Cheese</h3>
+                    <span class="text-amber font-bold text-lg">$4.49</span>
+                </div>
+                <p class="text-near-black/60 text-sm">Whole Egg, American Cheese, Salt, and fresh ground Black Pepper on a toasted Butter Croissant.</p>
+            </div>
+            <!-- Item 4 -->
+            <div class="menu-item bg-white p-6 rounded-xl shadow-sm border border-amber/10 hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-espresso text-xl"> Lox Bagel</h3>
+                    <span class="text-amber font-bold text-lg">$6.99</span>
+                </div>
+                <p class="text-near-black/60 text-sm">Lox (smoked salmon) with capers, Red Onion, Cream Cheese, and fresh ground Black Pepper on a toasted Bagel.</p>
+            </div>
+            <!-- Item 8 -->
+            <div class="menu-item bg-white p-6 rounded-xl shadow-sm border border-amber/10 hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-espresso text-xl"> Pastrami Pastrami!!!</h3>
+                    <span class="text-amber font-bold text-lg">$6.99</span>
+                </div>
+                <p class="text-near-black/60 text-sm">Pastrami, Whole Egg, and Pepperjack Cheese on Wheat, White, or Sourdough Toast.</p>
+            </div>
+            <!-- Item Latte -->
+            <div class="menu-item bg-white p-6 rounded-xl shadow-sm border border-amber/10 hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-bold text-espresso text-xl">Café Latte</h3>
+                    <span class="text-amber font-bold text-lg">$3.25+</span>
+                </div>
+                <p class="text-near-black/60 text-sm">Hand-pulled double shot espresso with silky steamed milk.</p>
+            </div>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center mt-12 fade-up">
+            <a href="menu.html" class="inline-block bg-espresso text-cream px-10 py-4 rounded-full font-bold text-lg hover:bg-near-black transition-all shadow-xl mb-12">View Full Menu</a>
+            
+            <p class="text-near-black/50 italic mb-6">"Full menu subject to change. Ask us what's new."</p>
+            <div class="bg-espresso text-cream p-8 rounded-2xl inline-block shadow-xl">
+                <p class="text-lg mb-2">Walk in or call to order:</p>
+                <a href="tel:4152888628" class="text-3xl font-bold text-amber">(415) 288-8628</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white py-20 px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="fade-up">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5] bg-cream">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cafe Me Atmosphere" class="object-cover w-full h-full opacity-90">
+                    <div class="absolute inset-0 bg-espresso/10"></div>
+                </div>
+            </div>
+            <div class="fade-up">
+                <h2 class="text-4xl md:text-5xl text-espresso font-bold mb-8">A Little Spot with a Lot of Heart</h2>
+                <div class="space-y-6 text-near-black/80 text-lg leading-relaxed">
+                    <p>Cafe Me is tucked between the towering high-rises of San Francisco's Financial District — just steps away from the iconic **Transamerica Pyramid** and the **Embarcadero Center**. If you're a local, you already know the deal.</p>
+                    <p>Since opening, we've been the go-to breakfast spot for the morning crowd that wants something real: fresh sandwiches, good coffee, and a friendly face to start their day with. Every order is made to order — no pre-wrapped, no shortcuts. Just good food, fast.</p>
+                    <p>Come say hi. We're open Monday through Friday, 5:30 AM to 11 AM. Weekends are our days off — even cafés need rest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours & Location Section -->
+    <section id="location" class="bg-cream py-20 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch fade-up">
+            <!-- Hours Card -->
+            <div class="bg-espresso text-cream p-10 md:p-16 rounded-3xl flex flex-col justify-center shadow-2xl">
+                <h2 class="text-4xl font-bold mb-8 text-amber">Catch Us Early</h2>
+                <div class="space-y-4 mb-10 text-xl font-serif">
+                    <div class="flex justify-between border-b border-cream/10 pb-2">
+                        <span>Mon – Thu</span>
+                        <span class="text-amber">5:30 AM – 3:00 PM</span>
+                    </div>
+                    <div class="flex justify-between border-b border-cream/10 pb-2">
+                        <span>Friday</span>
+                        <span class="text-amber">5:30 AM – 1:00 PM</span>
+                    </div>
+                    <div class="flex justify-between opacity-50">
+                        <span>Sat – Sun</span>
+                        <span>Closed</span>
+                    </div>
+                </div>
+                <p class="text-cream/60 italic mb-8">"Food prep area closes 1 hour before shop closes!"</p>
+                <div class="space-y-4 text-lg">
+                    <div class="flex items-start space-x-3">
+                        <span class="text-amber">📍</span>
+                        <span>500 Washington St, San Francisco, CA 94111</span>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <span class="text-amber">📞</span>
+                        <a href="tel:4152888628" class="hover:text-amber transition-colors">(415) 288-8628</a>
+                    </div>
+                </div>
+                <a href="https://www.google.com/maps/dir//Cafe+Me,+500+Washington+St,+San+Francisco,+CA+94111" target="_blank" class="mt-10 inline-block border-2 border-amber text-amber px-8 py-4 rounded-xl font-bold text-center hover:bg-amber hover:text-white transition-all">Open in Google Maps →</a>
+            </div>
+
+            <!-- Map Embed -->
+            <div class="h-[500px] lg:h-auto rounded-3xl overflow-hidden shadow-xl">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0" 
+                    loading="lazy" 
+                    allowfullscreen 
+                    src="https://www.google.com/maps/embed/v1/place?key=REPLACE_WITH_ACTUAL_API_KEY_OR_USE_STATIC_IFRAME&q=Cafe+Me+500+Washington+St+San+Francisco+CA">
+                </iframe>
+                <!-- Using a simpler embed without key if needed -->
+                <script>
+                    const iframe = document.querySelector('#location iframe');
+                    iframe.src = "https://www.google.com/maps?q=Cafe%20Me%20500%20Washington%20St%20San%20Francisco&output=embed";
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-white py-20 px-6 overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center mb-16 fade-up">
+            <h2 class="text-4xl md:text-5xl text-espresso font-bold">What People Are Saying</h2>
+        </div>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 fade-up">
+            <!-- Review 1 -->
+            <div class="bg-cream p-8 rounded-2xl border-l-4 border-amber relative">
+                <span class="text-amber text-6xl absolute top-4 right-6 opacity-20 font-serif">“</span>
+                <p class="text-near-black/80 text-lg mb-6 leading-relaxed">"One of the best breakfast sandwiches I've had in SF. The #2 on a croissant is life-changing."</p>
+                <div class="flex items-center space-x-1 mb-2">
+                    <span class="text-amber text-xl">★★★★★</span>
+                </div>
+                <p class="text-near-black/40 text-sm uppercase tracking-wider">— Yelp, Jan 2026</p>
+            </div>
+            <!-- Review 2 -->
+            <div class="bg-cream p-8 rounded-2xl border-l-4 border-amber relative">
+                <span class="text-amber text-6xl absolute top-4 right-6 opacity-20 font-serif">“</span>
+                <p class="text-near-black/80 text-lg mb-6 leading-relaxed">"The Pastrami and Egg sandwich is a hidden gem. Super fast service for the FiDi morning rush."</p>
+                <div class="flex items-center space-x-1 mb-2">
+                    <span class="text-amber text-xl">★★★★★</span>
+                </div>
+                <p class="text-near-black/40 text-sm uppercase tracking-wider">— Google Maps, Nov 2025</p>
+            </div>
+            <!-- Review 3 -->
+            <div class="bg-cream p-8 rounded-2xl border-l-4 border-amber relative">
+                <span class="text-amber text-6xl absolute top-4 right-6 opacity-20 font-serif">“</span>
+                <p class="text-near-black/80 text-lg mb-6 leading-relaxed">"Quick, affordable, and consistently delicious. My daily stop before heading into the office."</p>
+                <div class="flex items-center space-x-1 mb-2">
+                    <span class="text-amber text-xl">★★★★★</span>
+                </div>
+                <p class="text-near-black/40 text-sm uppercase tracking-wider">— TripAdvisor, Feb 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="bg-espresso text-cream py-24 px-6 text-center">
+        <div class="max-w-4xl mx-auto fade-up">
+            <h2 class="text-5xl font-bold mb-6 text-amber">Come Find Us</h2>
+            <p class="text-xl mb-12 text-cream/80">No reservations. No apps. Just walk in.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+                <div>
+                    <span class="text-3xl block mb-2">📍</span>
+                    <h4 class="font-bold text-amber mb-1 uppercase tracking-widest text-sm">Address</h4>
+                    <p>500 Washington St<br>SF, CA 94111</p>
+                </div>
+                <div>
+                    <span class="text-3xl block mb-2">📞</span>
+                    <h4 class="font-bold text-amber mb-1 uppercase tracking-widest text-sm">Phone</h4>
+                    <p>(415) 288-8628</p>
+                </div>
+                <div>
+                    <span class="text-3xl block mb-2">🕕</span>
+                    <h4 class="font-bold text-amber mb-1 uppercase tracking-widest text-sm">Hours</h4>
+                    <p>Mon-Thu until 3 PM<br>Fri until 1 PM</p>
+                </div>
+            </div>
+
+            <a href="https://www.google.com/maps/dir//Cafe+Me,+500+Washington+St,+San+Francisco,+CA+94111" target="_blank" class="bg-amber text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-opacity-90 transition-all shadow-2xl inline-block transform hover:scale-105">Get Directions on Google Maps</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-footer-black text-cream/50 py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+                <div class="mb-8 md:mb-0 text-center md:text-left">
+                    <span class="text-3xl font-script text-amber block mb-2">Cafe Me</span>
+                    <p class="text-sm">Your morning spot in the Financial District.</p>
+                </div>
+                <div class="flex space-x-8 text-sm uppercase tracking-widest">
+                    <a href="#menu" class="hover:text-amber transition-colors">Menu</a>
+                    <a href="#about" class="hover:text-amber transition-colors">About</a>
+                    <a href="#location" class="hover:text-amber transition-colors">Location</a>
+                    <a href="#contact" class="hover:text-amber transition-colors">Contact</a>
+                </div>
+            </div>
+            <div class="border-t border-cream/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2025 Cafe Me · San Francisco, CA · Designed with ☕</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="https://www.yelp.com/biz/cafe-me-san-francisco-2" target="_blank" class="opacity-60 hover:opacity-100 transition-opacity">Yelp</a>
+                    <a href="https://www.tripadvisor.com/Restaurant_Review-g60713-d3455325-Reviews-Cafe_Me-San_Francisco_California.html" target="_blank" class="opacity-60 hover:opacity-100 transition-opacity">TripAdvisor</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Animation Logic
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Mobile Drawer Logic
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const closeDrawer = document.getElementById('close-drawer');
+        const drawerLinks = mobileDrawer.querySelectorAll('a');
+
+        menuToggle.addEventListener('click', () => {
+            mobileDrawer.classList.remove('translate-x-full');
+        });
+
+        closeDrawer.addEventListener('click', () => {
+            mobileDrawer.classList.add('translate-x-full');
+        });
+
+        drawerLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileDrawer.classList.add('translate-x-full');
+            });
+        });
+
+        // Navbar Scroll Logic
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled');
+                nav.classList.remove('bg-transparent');
+            } else {
+                nav.classList.remove('nav-scrolled');
+                nav.classList.add('bg-transparent');
+            }
+        });
+    </script>
+</body>
+</html>

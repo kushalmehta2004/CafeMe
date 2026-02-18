@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Menu | Cafe Me - San Francisco</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:wght@400;600;700&family=Lora:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        espresso: '#2C1A0E',
+                        cream: '#F5ECD7',
+                        amber: '#D4872A',
+                        sage: '#7A9E7E',
+                        'near-black': '#1A1A1A',
+                        'footer-black': '#111111',
+                    },
+                    fontFamily: {
+                        serif: ['Lora', 'Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        script: ['Dancing Script', 'cursive'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F5ECD7;
+            color: #1A1A1A;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .nav-scrolled {
+            background-color: #2C1A0E;
+        }
+    </style>
+</head>
+<body class="bg-cream text-near-black min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 left-0 w-full z-50 transition-all duration-300 px-6 py-4 flex items-center justify-between bg-espresso shadow-lg">
+        <a href="index.html" class="flex items-center space-x-2">
+            <span class="text-3xl font-script text-amber">Cafe Me</span>
+        </a>
+        <div class="flex items-center space-x-6 text-cream">
+            <a href="index.html" class="hover:text-amber transition-colors">Home</a>
+            <a href="index.html#location" class="hover:text-amber transition-colors">Location</a>
+        </div>
+    </nav>
+
+    <header class="py-16 text-center bg-white/30 border-b border-espresso/5">
+        <h1 class="text-5xl md:text-6xl text-espresso font-bold mb-4">Our Full Menu</h1>
+        <p class="text-near-black/70 text-lg max-w-2xl mx-auto px-6">Every order is made fresh to order. No substitutions where noted.</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            
+            <!-- Left Column -->
+            <div class="space-y-12">
+                
+                <!-- Breakfast Sandwiches -->
+                <section>
+                    <h2 class="text-3xl text-amber font-bold border-b-2 border-amber/20 pb-2 mb-6 uppercase tracking-wider">Breakfast Sandwiches</h2>
+                    <p class="text-xs italic mb-6 text-espresso/60">(NO SUBSTITUTION)</p>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#1. Bagel, Egg & Cheese</h3>
+                                <p class="text-sm text-near-black/60">Whole Egg, American Cheese, Salt, and fresh ground Black Pepper with a touch of Butter on a toasted Bagel.</p>
+                            </div>
+                            <span class="font-bold text-amber">$3.99</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#2. Croissant, Egg & Cheese</h3>
+                                <p class="text-sm text-near-black/60">Whole Egg, American Cheese, Salt, and fresh ground Black Pepper on a toasted Butter Croissant.</p>
+                            </div>
+                            <span class="font-bold text-amber">$4.49</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#3. English Muffin, Egg & Cheese</h3>
+                                <p class="text-sm text-near-black/60">Whole Egg, American Cheese, Salt, and fresh ground Black Pepper with a touch of Butter on a toasted English Muffin.</p>
+                            </div>
+                            <span class="font-bold text-amber">$3.49</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#4. Lox Bagel</h3>
+                                <p class="text-sm text-near-black/60">Lox (smoked salmon) with capers, Red Onion, Cream Cheese, and fresh ground Black Pepper on a toasted Bagel.</p>
+                            </div>
+                            <span class="font-bold text-amber">$6.99</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#5. Toast, Egg & Cheese</h3>
+                                <p class="text-sm text-near-black/60">Whole Egg, Jack & Cheddar Cheese mix, Salt, and fresh ground Black Pepper on Wheat, White, or Sourdough Toast.</p>
+                            </div>
+                            <span class="font-bold text-amber">$3.99</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#6. Tortilla, Egg & Cheese</h3>
+                                <p class="text-sm text-near-black/60">Whole Egg, Jack & Cheddar Cheese mix, and Salt with fresh ground Black Pepper on a warm Flour Tortilla.</p>
+                            </div>
+                            <span class="font-bold text-amber">$3.49</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#7. Corned Beef Special</h3>
+                                <p class="text-sm text-near-black/60">Corned Beef, Whole Egg, and Swiss Cheese on Wheat, White, or Sourdough Toast.</p>
+                            </div>
+                            <span class="font-bold text-amber">$6.99</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#8. Pastrami Pastrami!!!</h3>
+                                <p class="text-sm text-near-black/60">Pastrami, Whole Egg, and Pepperjack Cheese on Wheat, White, or Sourdough Toast.</p>
+                            </div>
+                            <span class="font-bold text-amber">$6.99</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#9. Breakfast Turkey Sandwich</h3>
+                                <p class="text-sm text-near-black/60">Turkey, Whole Egg, and Cheddar Cheese on Wheat, White, or Sourdough Toast.</p>
+                            </div>
+                            <span class="font-bold text-amber">$5.99</span>
+                        </div>
+                        <div class="flex justify-between items-start border-b border-espresso/5 pb-4">
+                            <div>
+                                <h3 class="font-bold text-xl">#10. Devil's Bagel</h3>
+                                <p class="text-sm text-near-black/60">Bacon and Cream Cheese on a toasted Bagel of your choice.</p>
+                            </div>
+                            <span class="font-bold text-amber">$4.25</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 bg-white/50 p-6 rounded-xl border border-espresso/5">
+                        <h4 class="font-bold text-amber uppercase tracking-widest text-sm mb-4">Sandwich Add-Ons</h4>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm">
+                            <div>
+                                <p class="font-bold mb-1">$1.00/each</p>
+                                <ul class="text-near-black/60">
+                                    <li>Bacon</li>
+                                    <li>Egg</li>
+                                    <li>Ham</li>
+                                    <li>Canadian Bacon</li>
+                                    <li>Sausage</li>
+                                    <li>Cucumber</li>
+                                    <li>Tomato</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <p class="font-bold mb-1">$1.50/each</p>
+                                <ul class="text-near-black/60">
+                                    <li>Spam</li>
+                                </ul>
+                                <p class="font-bold mt-2 mb-1">$2.00/each</p>
+                                <ul class="text-near-black/60">
+                                    <li>Corned Beef</li>
+                                    <li>Pastrami</li>
+                                    <li>Turkey</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <p class="font-bold mb-1">$3.50/each</p>
+                                <ul class="text-near-black/60">
+                                    <li>Lox</li>
+                                </ul>
+                                <p class="font-bold mt-2 mb-1">Add 25¢</p>
+                                <ul class="text-near-black/60">
+                                    <li>Cheese Substitution (Cheddar/Pepperjack)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bagels & Breads -->
+                <section>
+                    <h2 class="text-3xl text-amber font-bold border-b-2 border-amber/20 pb-2 mb-6 uppercase tracking-wider text-sm">Bagel, English Muffin, or Toast</h2>
+                    <p class="text-xs italic mb-6 text-espresso/60">WITH SPREAD (NO SUBSTITUTION)</p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <h3 class="font-bold">A. Butter and/or Jam</h3>
+                            <span class="text-amber font-bold">$2.99</span>
+                        </div>
+                        <div class="flex justify-between border-t border-espresso/5 pt-4">
+                            <h3 class="font-bold">B. Cream Cheese</h3>
+                            <span class="text-amber font-bold">$3.25</span>
+                        </div>
+                        <div class="flex justify-between border-t border-espresso/5 pt-4">
+                            <h3 class="font-bold">C. Peanut Butter</h3>
+                            <span class="text-amber font-bold">$3.25</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-4 bg-white/30 rounded-lg text-xs">
+                        <p class="font-bold mb-2">ADD-ONS ($1.00 each):</p>
+                        <p>Bacon, Cucumber, Egg, Tomato</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column -->
+            <div class="space-y-12">
+                
+                <!-- Coffee & Beverages -->
+                <section>
+                    <h2 class="text-3xl text-amber font-bold border-b-2 border-amber/20 pb-2 mb-6 uppercase tracking-wider">Coffee & Beverages</h2>
+                    <p class="text-xs italic mb-8 text-espresso/60">(HOT OR ICED) ALL ESPRESSO-BASED DRINKS ARE DOUBLE SHOT</p>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead>
+                                <tr class="text-xs uppercase text-amber tracking-widest border-b border-espresso/5">
+                                    <th class="py-2">Drink</th>
+                                    <th class="py-2">S (12oz)</th>
+                                    <th class="py-2">M (16oz)</th>
+                                    <th class="py-2">L (20oz)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm">
+                                <tr class="border-b border-espresso/5">
+                                    <td class="py-4 font-bold">Coffee</td>
+                                    <td>$2.00</td>
+                                    <td>$2.25</td>
+                                    <td>$2.50</td>
+                                </tr>
+                                <tr class="border-b border-espresso/5">
+                                    <td class="py-4 font-bold">Americano</td>
+                                    <td>$2.50</td>
+                                    <td>$2.50</td>
+                                    <td>$2.50</td>
+                                </tr>
+                                <tr class="border-b border-espresso/5">
+                                    <td class="py-4 font-bold">Café Au Lait</td>
+                                    <td>$2.75</td>
+                                    <td>$3.00</td>
+                                    <td>$3.25</td>
+                                </tr>
+                                <tr class="border-b border-espresso/5">
+                                    <td class="py-4 font-bold">Café Latte</td>
+                                    <td>$3.25</td>
+                                    <td>$3.50</td>
+                                    <td>$3.75</td>
+                                </tr>
+                                <tr class="border-b border-espresso/5">
+                                    <td class="py-4 font-bold">Cappuccino</td>
+                                    <td>$3.25</td>
+                                    <td>$3.50</td>
+                                    <td>$3.75</td>
+                                </tr>
+                                <tr class="border-b border-espresso/5">
+                                    <td class="py-4 font-bold">Mocha</td>
+                                    <td>$3.75</td>
+                                    <td>$4.00</td>
+                                    <td>$4.25</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-8 space-y-4">
+                        <div class="flex justify-between border-b border-espresso/5 pb-2">
+                            <span class="font-bold">Espresso (Double)</span>
+                            <span class="text-amber">$2.50</span>
+                        </div>
+                        <div class="flex justify-between border-b border-espresso/5 pb-2">
+                            <span class="font-bold">Iced Tea</span>
+                            <span class="text-amber">$2.00 / $2.25 / $2.50</span>
+                        </div>
+                        <div class="flex justify-between border-b border-espresso/5 pb-2">
+                            <span class="font-bold">Hot Tea</span>
+                            <span class="text-amber">$2.00</span>
+                        </div>
+                        <div class="flex justify-between border-b border-espresso/5 pb-2">
+                            <span class="font-bold">Hot Chocolate</span>
+                            <span class="text-amber">$2.75 / $3.00 / $3.25</span>
+                        </div>
+                        <div class="flex justify-between border-b border-espresso/5 pb-2">
+                            <span class="font-bold">Milk (Whole/2%/Nonfat)</span>
+                            <span class="text-amber">$1.50 / $2.00 / $2.50</span>
+                        </div>
+                        <div class="flex justify-between border-b border-espresso/5 pb-2">
+                            <span class="font-bold">Soy Milk</span>
+                            <span class="text-amber">$2.00 / $2.50 / $3.00</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 text-xs italic text-espresso/60 space-y-1">
+                        <p>*Almond Milk substitution: add $1.00</p>
+                        <p>*Extra Espresso Shots: add 75¢ each</p>
+                        <p>*Steamed Milk: add 50¢</p>
+                    </div>
+                </section>
+
+                <!-- Daily Fresh -->
+                <section>
+                    <h2 class="text-3xl text-amber font-bold border-b-2 border-amber/20 pb-2 mb-6 uppercase tracking-wider">Other Food</h2>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center border-b border-espresso/5 pb-2">
+                            <span class="font-bold text-xl uppercase tracking-tighter text-espresso/70">Wraps</span>
+                            <span class="text-amber font-bold">$7.00/Box</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-espresso/5 pb-2">
+                            <span class="font-bold text-xl uppercase tracking-tighter text-espresso/70">Deli Sandwiches</span>
+                            <span class="text-amber font-bold">$3.25/Half</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-espresso/5 pb-2">
+                            <span class="font-bold text-xl uppercase tracking-tighter text-espresso/70">Salad</span>
+                            <span class="text-amber font-bold">$7.00/each</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-espresso/5 pb-2">
+                            <span class="font-bold text-xl uppercase tracking-tighter text-espresso/70">Pastry</span>
+                            <span class="text-amber font-bold">$2.75/each</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-espresso/5 pb-2">
+                            <span class="font-bold text-xl uppercase tracking-tighter text-espresso/70">Fruit Cup</span>
+                            <span class="text-amber font-bold">$3.75/each</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-espresso/5 pb-2">
+                            <span class="font-bold text-xl uppercase tracking-tighter text-espresso/70 text-sm">Organic Hard-Boiled Egg</span>
+                            <span class="text-amber font-bold">$1.25/each</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-footer-black text-cream/50 py-12 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <span class="text-3xl font-script text-amber block mb-4">Cafe Me</span>
+            <p class="text-sm mb-6">500 Washington St, San Francisco, CA 94111</p>
+            <p class="text-xs">&copy; 2025 Cafe Me. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
